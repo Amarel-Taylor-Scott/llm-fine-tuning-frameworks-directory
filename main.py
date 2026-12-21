@@ -1,4 +1,4 @@
-"""LLM Fine-Tuning Frameworks Directory — CLI.
+"""LLM Fine-Tuning Frameworks Directory - CLI.
 
 Search, filter, and export a curated registry of LLM fine-tuning tools, and
 regenerate the README from it.

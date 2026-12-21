@@ -1,0 +1,21 @@
+# llm-fine-tuning-frameworks-directory
+
+> Machine-readable Python catalog and zero-dependency CLI (`ft-dir`) indexing LLM fine-tuning and post-training frameworks, RLHF/DPO/GRPO alignment toolkits, distributed-training infrastructure, no-code trainers, and managed fine-tuning services.
+
+## Core Files
+
+- [README.md](README.md): Auto-generated categorized directory tables, rules of thumb, and CLI usage.
+- [data.py](data.py): Typed `Tool` and `Category` registry entries.
+- [report.py](report.py): Deterministic Markdown generator for `README.md`.
+- [main.py](main.py): `ft-dir` search, filter, stats, CSV/JSON export, and regeneration CLI.
+- [SKILL.md](SKILL.md): Agent skill guide with CLI/Python quickstart and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Attribution, catalog scope, and foundational PEFT/alignment references.
+- [LICENSE](LICENSE): MIT license for catalog metadata and CLI code.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Reference walkthrough of multi-silo CodeGraph and DocGraph calibration.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.

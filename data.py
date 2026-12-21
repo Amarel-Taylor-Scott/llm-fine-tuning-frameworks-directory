@@ -1,14 +1,14 @@
-"""LLM Fine-Tuning Frameworks Directory — curated registry.
+"""LLM Fine-Tuning Frameworks Directory - curated registry.
 
 A catalog of tools for fine-tuning and post-training large language models:
 end-to-end frameworks and libraries, RLHF/alignment toolkits, distributed-
 training infrastructure, no-code/GUI trainers, and managed fine-tuning services.
-Entries are public projects/products catalogued with links — no third-party code
+Entries are public projects/products catalogued with links - no third-party code
 is vendored here.
 
 Each entry records: name, organization, category, primary language, a short note
 on supported methods (LoRA/QLoRA/full/DPO/RLHF/...), whether it is open-source,
-license, and a link. Specs reflect public info at time of writing — verify
+license, and a link. Specs reflect public info at time of writing - verify
 against the source. Curation is best-effort and community-correctable via PRs;
 uncertain fields are omitted.
 """
@@ -53,7 +53,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public fine-tuning tools (links only; no code vendored).
+# Registry - curated, public fine-tuning tools (links only; no code vendored).
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
     # --- Frameworks & libraries ---
@@ -110,14 +110,14 @@ TOOLS: list[Tool] = [
     Tool("nanoGPT", "Andrej Karpathy", Category.framework, "Python", "MIT",
          methods="full (train from scratch)", open_source=True,
          repo="https://github.com/karpathy/nanoGPT",
-         note="Minimal, hackable GPT training repo — great for learning.",
+         note="Minimal, hackable GPT training repo - great for learning.",
          tags=("minimal", "educational")),
 
     # --- RLHF / alignment ---
     Tool("TRL", "Hugging Face", Category.rl_alignment, "Python", "Apache-2.0",
          methods="SFT, DPO, GRPO, PPO, reward modeling", open_source=True,
          repo="https://github.com/huggingface/trl",
-         note="Transformer Reinforcement Learning — post-training library.",
+         note="Transformer Reinforcement Learning - post-training library.",
          tags=("dpo", "grpo", "ppo")),
     Tool("OpenRLHF", "OpenRLHF", Category.rl_alignment, "Python", "Apache-2.0",
          methods="PPO, GRPO, DPO, reward modeling (Ray + vLLM)", open_source=True,
@@ -175,24 +175,24 @@ TOOLS: list[Tool] = [
          tags=("desktop", "datasets")),
 
     # --- Managed fine-tuning services ---
-    Tool("OpenAI Fine-tuning", "OpenAI", Category.managed, "—", "proprietary",
+    Tool("OpenAI Fine-tuning", "OpenAI", Category.managed, "-", "proprietary",
          methods="SFT, DPO, RFT (hosted)",
          homepage="https://platform.openai.com/docs/guides/fine-tuning",
          note="Managed fine-tuning for OpenAI models.", tags=("hosted",)),
-    Tool("Together Fine-tuning", "Together AI", Category.managed, "—", "proprietary",
+    Tool("Together Fine-tuning", "Together AI", Category.managed, "-", "proprietary",
          methods="LoRA, full (hosted)",
          homepage="https://docs.together.ai/docs/fine-tuning-overview",
          note="Managed fine-tuning for open models with serving.", tags=("hosted", "open-models")),
-    Tool("Predibase", "Predibase", Category.managed, "—", "proprietary",
+    Tool("Predibase", "Predibase", Category.managed, "-", "proprietary",
          methods="LoRA, reinforcement fine-tuning (hosted)",
          homepage="https://predibase.com",
          note="Managed fine-tuning + serving (built on Ludwig/LoRAX).",
          tags=("hosted", "lorax")),
-    Tool("Lamini", "Lamini", Category.managed, "—", "proprietary",
+    Tool("Lamini", "Lamini", Category.managed, "-", "proprietary",
          methods="tuning + memory tuning (hosted)",
          homepage="https://www.lamini.ai",
          note="Enterprise LLM fine-tuning platform.", tags=("enterprise", "hosted")),
-    Tool("Google Vertex AI Tuning", "Google", Category.managed, "—", "proprietary",
+    Tool("Google Vertex AI Tuning", "Google", Category.managed, "-", "proprietary",
          methods="supervised tuning, distillation (hosted)",
          homepage="https://cloud.google.com/vertex-ai/generative-ai/docs/models/tune-models",
          note="Managed tuning for Gemini and open models on Vertex.", tags=("gcp", "hosted")),

@@ -1,0 +1,30 @@
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:axolotl-ai-cloud/axolotl", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:carperai/trlx", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:deepspeedai/deepspeed", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:h2oai/h2o-llmstudio", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:hiyouga/llama-factory", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:hpcaitech/colossalai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:huggingface/autotrain-advanced", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:huggingface/peft", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:huggingface/trl", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:internlm/xtuner", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:kiln-ai/kiln", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:lightning-ai/litgpt", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:ludwig-ai/ludwig", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:mistralai/mistral-finetune", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:modelscope/ms-swift", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:nvidia/megatron-lm", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:openrlhf/openrlhf", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:oumi-ai/oumi", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:pytorch/torchtune", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:unslothai/unsloth", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "to": "github:volcengine/verl", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/data.py", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/main.py", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/report.py", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory/tests", "to": "github:Amarel-Taylor-Scott/llm-fine-tuning-frameworks-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

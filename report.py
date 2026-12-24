@@ -103,9 +103,7 @@ def generate() -> str:
     out.append("- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: "
                "Live grader scoring fine-tuning context, alignment rubrics, and cross-silo epistemic "
                "contention on a continuous `0-100%` scale (`70%` Default Usable Confidence).")
-    out.append("- **[Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing)**: "
-               "Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults with hosted remote MCP, "
-               "vector search, and hybrid knowledge graphs.")
+    out.append("- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.")
     out.append("- Agent integration & citations: [SKILL.md](SKILL.md), [llms.txt](llms.txt), "
                "and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).\n")
 
